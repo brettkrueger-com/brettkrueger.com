@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brett Krueger · Voice Actor</title>
+<meta name="description" content="Voice actor for commercials, corporate voiceover, e-learning, games and animation, and audiobooks. Broadcast-ready audio, back within 24 hours.">
+<meta name="theme-color" content="#101215">
+
+<meta property="og:title" content="Brett Krueger · Voice Actor">
+<meta property="og:description" content="Voice actor for commercials, corporate voiceover, e-learning, games and animation, and audiobooks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brettkrueger.com/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  color-scheme:dark;
+  --bg:     #101215;
+  --text:   #EDEBE7;
+  --muted:  #9AA0A8;
+  --accent: #6B7BFF;
+  --hair:   rgba(237,235,231,.22);
+}
+
+*,*::before,*::after{ box-sizing:border-box }
+html{ -webkit-text-size-adjust:100% }
+
+body{
+  margin:0;
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  padding:clamp(2.5rem,8vw,5rem) clamp(1.5rem,7vw,3rem);
+  background:var(--bg);
+  color:var(--text);
+  font-family:"Instrument Sans", system-ui, sans-serif;
+  font-size:clamp(1.02rem,0.98rem + 0.2vw,1.11rem);
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+
+main{ width:100%; max-width:35rem }
+
+::selection{ background:var(--accent); color:#0B0D10 }
+a{ color:inherit }
+:focus-visible{ outline:2.5px solid var(--accent); outline-offset:4px; border-radius:3px }
+
+/* square, uncropped — it's a square composition, and its own black
+   ground sits almost flush with the page */
+.me{
+  width:clamp(7.5rem,22vw,9.5rem);
+  border-radius:10px;
+  overflow:hidden;
+  background:#000;
+  margin-bottom:2.5rem;
+}
+.me img{ width:100%; height:auto; display:block }
+
+.role{
+  font-size:0.8rem; font-weight:500; letter-spacing:0.11em;
+  text-transform:uppercase; color:var(--muted);
+  margin:0 0 0.9rem;
+}
+
+h1{
+  font-family:"Bricolage Grotesque", system-ui, sans-serif;
+  font-weight:700;
+  font-size:clamp(2rem,1.4rem + 2.6vw,3.05rem);
+  line-height:1.06;
+  letter-spacing:-0.035em;
+  margin:0 0 1.75rem;
+  text-wrap:balance;
+}
+
+/* one quiet mark, the way you'd score your own copy.
+   The word stays white — colour plus underline just reads as a link. */
+.em{ position:relative; white-space:nowrap }
+.em::after{
+  content:""; position:absolute; left:0; right:0; bottom:-0.02em;
+  height:0.09em; background:var(--accent); border-radius:99px;
+  transform:scaleX(0); transform-origin:left center;
+  animation:score .42s cubic-bezier(.35,0,.15,1) .5s forwards;
+}
+@keyframes score{ to{ transform:scaleX(1) } }
+
+p{ margin:0 0 1.15rem; color:var(--muted); text-wrap:pretty }
+p strong{ color:var(--text); font-weight:500 }
+p:last-of-type{ margin-bottom:0 }
+
+.mail{
+  display:inline-block;
+  margin-top:2.5rem;
+  font-family:"Bricolage Grotesque", system-ui, sans-serif;
+  font-weight:700;
+  font-size:clamp(1.15rem,0.95rem + 1vw,1.6rem);
+  letter-spacing:-0.03em;
+  text-decoration:none;
+  overflow-wrap:anywhere;
+  border-bottom:2px solid var(--hair);
+  padding-bottom:0.06em;
+  transition:border-color .18s ease, color .18s ease;
+}
+.mail:hover{ color:var(--accent); border-bottom-color:var(--accent) }
+
+@media (prefers-reduced-motion:reduce){
+  .em::after{ animation:none; transform:scaleX(1) }
+  *{ transition-duration:.01ms !important }
+}
+</style>
+</head>
+<body>
+
+<main>
+  <div class="me">
+    <img src="portrait.webp" width="512" height="512" alt="Brett Krueger">
+  </div>
+
+  <p class="role">Brett Krueger &middot; Voice actor</p>
+
+  <h1>Read like someone actually <span class="em">means it</span>.</h1>
+
+  <p>I record commercials, corporate voiceover, e&#8209;learning, games and animation, audiobooks: anything that needs a voice.</p>
+
+  <p><strong>48&nbsp;kHz / 24&#8209;bit WAV, cleaned and edited, back within 24 hours.</strong> Live direction on Zoom and pickups on script changes or misreads at no charge.</p>
+
+  <p>Send me your script and I&rsquo;ll record a page of it. Free, no obligation. You&rsquo;ll hear back within 24 hours.</p>
+
+  <a class="mail" href="mailto:admin+va@krux.us">admin+va@krux.us</a>
+</main>
+
+</body>
+</html>

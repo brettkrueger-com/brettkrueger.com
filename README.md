@@ -20,11 +20,9 @@ circular mask cut the edges off and turned the linework to mush.
 
 Settings → Pages → Source: **Deploy from a branch** → `main` / `/ (root)`.
 
-Goes live at `https://brettkrueger-com.github.io/brettkrueger.com/`.
-
-For the custom domain, point DNS at GitHub first, then set the domain under
-Settings → Pages — that writes the `CNAME` file for you. Adding `CNAME` by hand
-before DNS resolves will make the domain error out.
+`CNAME` points the site at `brettkrueger.com`, so that's where it serves from
+once DNS resolves to GitHub. `.nojekyll` stops GitHub running the files through
+Jekyll on the way out.
 
 ## Design notes
 
